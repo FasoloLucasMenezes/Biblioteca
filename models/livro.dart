@@ -15,10 +15,11 @@ class Livro {
   int get quantidade => _quantidade;
 
   void adicionarExemplares(int n) {
-    _quantidade = _quantidade + n;
+    if (n > 0) {
+      _quantidade = _quantidade + n;
+    }
   }
 
-  // Regra de negócio: só empresta se tiver exemplar
   bool emprestar() {
     if (_quantidade > 0) {
       _quantidade = _quantidade - 1;

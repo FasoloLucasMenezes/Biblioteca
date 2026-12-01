@@ -5,7 +5,7 @@ class Emprestimo {
   final int id;
   String dataEmprestimo;
   String dataDevolucao;
-  String? dataDevolvida; // fica null até o livro voltar
+  String? dataDevolvida;
   double valor;
   Pessoa pessoa;
   Livro livro;
@@ -20,7 +20,6 @@ class Emprestimo {
     required this.livro,
   });
 
-  // Regra de negócio: o livro já voltou?
   bool foiDevolvido() {
     return dataDevolvida != null;
   }

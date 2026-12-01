@@ -14,7 +14,6 @@ class Multa {
 
   double get valorPago => _valorPago;
 
-  // Regra de negócio: não dá para pagar mais que o total
   void pagar(double valor) {
     _valorPago = _valorPago + valor;
     if (_valorPago > valorTotal) {
